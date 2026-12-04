@@ -1,17 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  	<url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+	xmlns:xhtml="http://www.w3.org/1999/xhtml">
+	<url>
 		<loc>https://sara01-s.github.io/portfolio/</loc>
-		<lastmod>2026-09-09</lastmod>
+		<xhtml:link rel="alternate" hreflang="en" href="https://sara01-s.github.io/portfolio/"/>
+		<xhtml:link rel="alternate" hreflang="es" href="https://sara01-s.github.io/portfolio/es/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://sara01-s.github.io/portfolio/"/>
+		<lastmod>2026-12-04</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>1.0</priority>
-  	</url>
-  	<url>
-    	<loc>https://sara01-s.github.io/portfolio/blog/index.html</loc>
-    	<lastmod>2026-09-09</lastmod> <changefreq>monthly</changefreq>
-    	<priority>0.8</priority>
-  	</url>
-  	<url>
+	</url>
+	<url>
+		<loc>https://sara01-s.github.io/portfolio/es/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://sara01-s.github.io/portfolio/"/>
+		<xhtml:link rel="alternate" hreflang="es" href="https://sara01-s.github.io/portfolio/es/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://sara01-s.github.io/portfolio/"/>
+		<lastmod>2026-12-04</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>1.0</priority>
+	</url>
+	<url>
+		<loc>https://sara01-s.github.io/portfolio/blog/index.html</loc>
+		<lastmod>2026-09-24</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.8</priority>
+	</url>
+	<url>
 		<loc>https://sara01-s.github.io/portfolio/blog/posts/shell-texturing/index.html</loc>
 		<lastmod>2026-09-09</lastmod>
 		<changefreq>never</changefreq>

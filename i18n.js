@@ -12,7 +12,7 @@ const translations = {
 		'hero.greeting': 'Hello!',
 		'hero.h1context': 'Sara San Martín, Gameplay and Tools Programmer',
 		'hero.intro': 'I\'m <i>Sara San Martín</i>, a <span class="highlight">gameplay</span> and <span class="highlight">tools programmer</span>.',
-		'hero.specialty': 'I build games and the tools behind them, in Unity/C# and C++, with 6 years of experience in Unity. I\'m credited as a graphics programmer on <i>The Eightfold Path</i> (PC and consoles), and I\'m now making <i>SplineIt</i>, a rhythm game with its own level editor and online level sharing.',
+		'hero.specialty': 'I build games and the tools behind them, in Unity/C# and C++, with 6 years of experience in Unity. I\'m credited as a graphics programmer on <i>The Eightfold Path</i> (PC and consoles), and I\'m now making <i>Spline It</i>, a rhythm game with its own level editor and online level sharing.',
 
 		'category.projects': 'PROJECTS',
 		'category.games': 'GAMES',
@@ -23,9 +23,9 @@ const translations = {
 		'talk.four': 'Audio synchronization',
 		'talk.five': 'Game engines',
 
-		'project.splineit': 'SplineIt',
+		'project.splineit': 'Spline It',
 		'project.splineit.sub': 'My rhythm game in Unity/C#, with online levels',
-		'project.splineiteditor': 'SplineIt: Chart Editor',
+		'project.splineiteditor': 'Spline It: Chart Editor',
 		'project.splineiteditor.sub': 'The level editor that ships with the game',
 		'project.watercolor': 'Watercolor Processor',
 		'project.watercolor.sub': 'Watercolor-style image filter',
@@ -84,8 +84,8 @@ const translations = {
 		'post.sourcecode': 'Source Code: ',
 		'post.backtoblog': 'Back to blog',
 
-		'meta.description': 'Sara San Martín is a gameplay and tools programmer (Unity/C#, C++). Explore her games, tools, engine work and talks.',
-		'meta.ogdescription': 'Personal Sara\'s website. Explore her projects, games, blogs and more.',
+		'meta.description': 'Sara San Martín is a gameplay and tools programmer (Unity/C#, C++) in Santiago, Chile, making the rhythm game Spline It. Explore her games, tools, engine work and talks.',
+		'meta.ogdescription': 'Gameplay and tools programmer in Unity/C# and C++. Games, tools, engine work and talks, including the rhythm game Spline It.',
 		'meta.blogdescription': 'Technical articles by Sara San Martín about engine and game development, graphics programming and shaders.',
 		'meta.postdescription': 'A step-by-step breakdown of the Shell Texturing technique for rendering fur and grass in games, implemented in Unity with GLSL shaders.',
 
@@ -99,7 +99,7 @@ const translations = {
 		'hero.greeting': '¡Hola!',
 		'hero.h1context': 'Sara San Martín, programadora de gameplay y herramientas',
 		'hero.intro': 'Soy <i>Sara San Martín</i>, <span class="highlight">programadora de gameplay</span> y <span class="highlight">herramientas</span>.',
-		'hero.specialty': 'Hago juegos y las herramientas para crearlos, en Unity/C# y C++, con 6 años de experiencia en Unity. Estoy acreditada como programadora gráfica en <i>The Eightfold Path</i> (PC y consolas), y ahora estoy haciendo <i>SplineIt</i>, un juego de ritmo con su propio editor de niveles y niveles online.',
+		'hero.specialty': 'Hago juegos y las herramientas para crearlos, en Unity/C# y C++, con 6 años de experiencia en Unity. Estoy acreditada como programadora gráfica en <i>The Eightfold Path</i> (PC y consolas), y ahora estoy haciendo <i>Spline It</i>, un juego de ritmo con su propio editor de niveles y niveles online.',
 
 		'category.projects': 'PROYECTOS',
 		'category.games': 'JUEGOS',
@@ -110,9 +110,9 @@ const translations = {
 		'talk.four': 'Sincronización de audio',
 		'talk.five': 'Motores de videojuegos',
 
-		'project.splineit': 'SplineIt',
+		'project.splineit': 'Spline It',
 		'project.splineit.sub': 'Mi juego de ritmo en Unity/C#, con niveles online',
-		'project.splineiteditor': 'SplineIt: editor de charts',
+		'project.splineiteditor': 'Spline It: editor de charts',
 		'project.splineiteditor.sub': 'El editor de niveles que trae el juego',
 		'project.watercolor': 'Procesador acuarela',
 		'project.watercolor.sub': 'Filtro de imagen estilo acuarela',
@@ -171,8 +171,8 @@ const translations = {
 		'post.sourcecode': 'Código fuente: ',
 		'post.backtoblog': 'Volver al blog',
 
-		'meta.description': 'Sara San Martín es programadora de gameplay y herramientas (Unity/C#, C++). Explora sus juegos, herramientas, motores y charlas.',
-		'meta.ogdescription': 'Sitio web personal de Sara. Explora sus proyectos, juegos, blogs y más.',
+		'meta.description': 'Sara San Martín es programadora de gameplay y herramientas (Unity/C#, C++) en Santiago de Chile, y está haciendo el juego de ritmo Spline It. Explora sus juegos, herramientas, motores y charlas.',
+		'meta.ogdescription': 'Programadora de gameplay y herramientas en Unity/C# y C++. Juegos, herramientas, motores y charlas, incluido el juego de ritmo Spline It.',
 		'meta.blogdescription': 'Artículos técnicos de Sara San Martín sobre desarrollo de motores y videojuegos, programación gráfica y shaders.',
 		'meta.postdescription': 'Análisis paso a paso de la técnica de Shell Texturing para renderizar pelaje y césped en videojuegos, implementada en Unity con shaders GLSL.',
 
@@ -180,6 +180,21 @@ const translations = {
 		'lang.togglelabel': 'View this page in English',
 	},
 };
+
+/* Pages with one URL per language (the landing: / and /es/) list them as
+   <link rel="alternate" hreflang>. Their language is fixed by the URL, and the
+   switch moves to the other URL. Pages without them (the blog) swap text in place. */
+function languageUrls() {
+	const urls = {};
+
+	document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((link) => {
+		if (SUPPORTED_LANGS.includes(link.hreflang)) {
+			urls[link.hreflang] = link.href;
+		}
+	});
+
+	return urls;
+}
 
 /* Reads the stored choice first, then falls back to the browser's preferences. */
 function detectLang() {
@@ -264,16 +279,45 @@ function currentLang() {
 		: DEFAULT_LANG;
 }
 
-/* Set the language before first paint to avoid a flash of the wrong text. */
-applyLang(detectLang());
+const LANGUAGE_URLS = languageUrls();
+const HAS_LANGUAGE_URLS = Object.keys(LANGUAGE_URLS).length > 0;
+
+if (HAS_LANGUAGE_URLS) {
+	/* The page already holds its language's text. Only the default (English)
+	   page sends a visitor who prefers Spanish to /es/; /es/ never redirects,
+	   so its URL always shows Spanish to people and to search engines. */
+	const pageLang = currentLang();
+	const wanted = detectLang();
+
+	if (pageLang === DEFAULT_LANG && wanted !== pageLang && LANGUAGE_URLS[wanted]) {
+		location.replace(LANGUAGE_URLS[wanted] + location.hash);
+	}
+} else {
+	/* Set the language before first paint to avoid a flash of the wrong text. */
+	applyLang(detectLang());
+}
 
 document.addEventListener('DOMContentLoaded', () => {
-	applyLang(currentLang());
+	if (!HAS_LANGUAGE_URLS) {
+		applyLang(currentLang());
+	}
 
 	document.querySelectorAll('.lang-toggle').forEach((toggle) => {
 		toggle.addEventListener('click', (event) => {
 			event.preventDefault();
-			setLang(currentLang() === 'es' ? 'en' : 'es');
+			const next = currentLang() === 'es' ? 'en' : 'es';
+
+			if (HAS_LANGUAGE_URLS && LANGUAGE_URLS[next]) {
+				try {
+					localStorage.setItem(STORAGE_KEY, next);
+				} catch (error) {
+					/* The link still works, the choice just won't be remembered. */
+				}
+				location.href = LANGUAGE_URLS[next] + location.hash;
+				return;
+			}
+
+			setLang(next);
 		});
 	});
 });

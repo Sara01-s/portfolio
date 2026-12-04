@@ -5,19 +5,26 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="description" data-i18n-attr="content: meta.description"
-		content="Sara San Martín is a gameplay and tools programmer (Unity/C#, C++). Explore her games, tools, engine work and talks.">
+		content="Sara San Martín is a gameplay and tools programmer (Unity/C#, C++) in Santiago, Chile, making the rhythm game Spline It. Explore her games, tools, engine work and talks.">
 	<meta property="og:title" content="Sara San Martín | Gameplay &amp; Tools Programmer">
 	<meta property="og:description" data-i18n-attr="content: meta.ogdescription"
-		content="Personal Sara's website. Explore her projects, games, blogs and more.">
-	<meta property="og:image" content="https://sara01-s.github.io/portfolio/resources/icon_clouds_rounded.webp">
+		content="Gameplay and tools programmer in Unity/C# and C++. Games, tools, engine work and talks, including the rhythm game Spline It.">
+	<meta property="og:image" content="https://sara01-s.github.io/portfolio/resources/og-image.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Sara San Martín, Gameplay &amp; Tools Programmer. Screenshot of her rhythm game Spline It.">
 	<meta property="og:url" content="https://sara01-s.github.io/portfolio/">
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="Sara San Martín">
 	<meta property="og:locale" content="en_US">
 	<meta property="og:locale:alternate" content="es_ES">
 	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://sara01-s.github.io/portfolio/resources/og-image.jpg">
 	<title>Sara San Martín | Gameplay &amp; Tools Programmer</title>
 	<link rel="canonical" href="https://sara01-s.github.io/portfolio/">
+	<link rel="alternate" hreflang="en" href="https://sara01-s.github.io/portfolio/">
+	<link rel="alternate" hreflang="es" href="https://sara01-s.github.io/portfolio/es/">
+	<link rel="alternate" hreflang="x-default" href="https://sara01-s.github.io/portfolio/">
 	<link rel="icon" type="image/webp" href="https://sara01-s.github.io/portfolio/resources/icon_clouds_rounded.webp">
 
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,21 +38,50 @@
 	<script src="i18n.js?v=20260924-2"></script>
 
 	<script type="application/ld+json">
-    {
+	{
 		"@context": "https://schema.org",
-		"@type": "Person",
-		"name": "Sara San Martín",
-		"url": "https://sara01-s.github.io/portfolio/",
-		"image": "https://sara01-s.github.io/portfolio/resources/icon_clouds_rounded.webp",
-		"sameAs": [
-			"https://github.com/Sara01-s",
-			"https://www.linkedin.com/in/sara-sm01/",
-			"https://sara01.itch.io/"
-		],
-		"jobTitle": "Gameplay and Tools Programmer",
-		"alumniOf": "Instituto Profesional Arcos"
-    }
-    </script>
+		"@graph": [
+			{
+				"@type": "Person",
+				"@id": "https://sara01-s.github.io/portfolio/#sara",
+				"name": "Sara San Martín",
+				"alternateName": "Sara01",
+				"url": "https://sara01-s.github.io/portfolio/",
+				"image": "https://sara01-s.github.io/portfolio/resources/icon_clouds_rounded.webp",
+				"jobTitle": "Gameplay and Tools Programmer",
+				"description": "Gameplay and tools programmer in Unity/C# and C++, based in Santiago, Chile. Credited on The Eightfold Path and making the rhythm game Spline It.",
+				"address": { "@type": "PostalAddress", "addressLocality": "Santiago", "addressCountry": "CL" },
+				"knowsAbout": ["Gameplay programming", "Tools programming", "Unity", "C#", "C++", "Unreal Engine", "OpenGL", "Vulkan", "Entity Component System", "Data-oriented design", "Real-time rendering", "Shaders", "Performance optimization"],
+				"knowsLanguage": ["es", "en"],
+				"alumniOf": { "@type": "EducationalOrganization", "name": "Instituto Profesional Arcos" },
+				"sameAs": [
+					"https://github.com/Sara01-s",
+					"https://www.linkedin.com/in/sara-sm01/",
+					"https://sara01.itch.io/",
+					"https://splineit.com/"
+				]
+			},
+			{
+				"@type": "WebSite",
+				"@id": "https://sara01-s.github.io/portfolio/#website",
+				"url": "https://sara01-s.github.io/portfolio/",
+				"name": "Sara San Martín",
+				"inLanguage": ["en", "es"],
+				"author": { "@id": "https://sara01-s.github.io/portfolio/#sara" }
+			},
+			{
+				"@type": "VideoGame",
+				"name": "Spline It",
+				"url": "https://splineit.com/",
+				"description": "A rhythm game on a rail that bends, splits and travels through scenery. Level editor and online included.",
+				"genre": "Rhythm",
+				"gamePlatform": ["Windows", "Android"],
+				"image": "https://splineit.com/assets/img/screenshot-nimbus.png",
+				"author": { "@id": "https://sara01-s.github.io/portfolio/#sara" }
+			}
+		]
+	}
+	</script>
 </head>
 
 <body>
@@ -57,20 +93,16 @@
 	<main class="main-container">
 		<div class="logo-container">
 			<div class="logo-circle"></div>
-			<a href="blog/index.html" class="blog" data-i18n="nav.blog">Blog</a>
+			<a href="blog/index.html" class="blog" data-i18n="nav.blog">Blogs</a>
 			<button type="button" class="lang-toggle" data-i18n="lang.toggle"
-				data-i18n-attr="aria-label: lang.togglelabel, title: lang.togglelabel">ES</button>
+				data-i18n-attr="aria-label: lang.togglelabel, title: lang.togglelabel" aria-label="Ver esta página en español" title="Ver esta página en español">ES</button>
 		</div>
 
 		<section class="hero">
 			<h1><span data-i18n="hero.greeting">Hello!</span><span class="visually-hidden"
 					data-i18n="hero.h1context">Sara San Martín, Gameplay and Tools Programmer</span></h1>
-			<p data-i18n="hero.intro">I'm <i>Sara San Martín</i>, a <span class="highlight">gameplay</span> and
-				<span class="highlight">tools programmer</span>.</p>
-			<p data-i18n="hero.specialty">I build games and the tools behind them, in Unity/C# and C++, with 6 years of
-				experience in Unity. I'm credited as a graphics programmer on <i>The Eightfold Path</i> (PC and consoles), and I'm
-				now making <i>SplineIt</i>, a rhythm game with its own level editor and online level sharing.
-			</p>
+			<p data-i18n="hero.intro">I'm <i>Sara San Martín</i>, a <span class="highlight">gameplay</span> and <span class="highlight">tools programmer</span>.</p>
+			<p data-i18n="hero.specialty">I build games and the tools behind them, in Unity/C# and C++, with 6 years of experience in Unity. I'm credited as a graphics programmer on <i>The Eightfold Path</i> (PC and consoles), and I'm now making <i>Spline It</i>, a rhythm game with its own level editor and online level sharing.</p>
 			<div class="social-links">
 				<a href="https://github.com/Sara01-s" class="social-dot" target="_blank" rel="noopener noreferrer"
 					aria-label="GitHub" title="GitHub">
@@ -102,19 +134,19 @@
 			<a href="https://splineit.com/" target="_blank" rel="noopener noreferrer" class="project">
 				<div class="item-content">
 					<img loading="lazy" decoding="async" src="resources/tex_splineit_gameplay.webp"
-						alt="SplineIt gameplay: a rhythm game rail splitting in two under a night sky.">
-					<div class="item-text"><span data-i18n="project.splineit">SplineIt</span> <img loading="lazy" decoding="async" src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
+						alt="Spline It gameplay: a rhythm game rail splitting in two under a night sky.">
+					<div class="item-text"><span data-i18n="project.splineit">Spline It</span> <img loading="lazy" decoding="async" src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 								alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.splineit.sub"></span></div>
+						<span class="item-sub" data-i18n="project.splineit.sub">My rhythm game in Unity/C#, with online levels</span></div>
 				</div>
 			</a>
 			<a href="https://splineit.com/presskit/" target="_blank" rel="noopener noreferrer" class="project">
 				<div class="item-content">
 					<img loading="lazy" decoding="async" src="resources/tex_splineit_editor.webp"
-						alt="SplineIt chart editor: path view, tools, inspector, checks and timeline.">
-					<div class="item-text"><span data-i18n="project.splineiteditor">SplineIt: Chart Editor</span> <img loading="lazy" decoding="async" src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
+						alt="Spline It chart editor: path view, tools, inspector, checks and timeline.">
+					<div class="item-text"><span data-i18n="project.splineiteditor">Spline It: Chart Editor</span> <img loading="lazy" decoding="async" src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 								alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.splineiteditor.sub"></span></div>
+						<span class="item-sub" data-i18n="project.splineiteditor.sub">The level editor that ships with the game</span></div>
 				</div>
 			</a>
 			<a href="https://store.steampowered.com/app/1736620/The_Eightfold_Path/" target="_blank"
@@ -135,10 +167,10 @@
 						<source src="resources/video_eightfold_path.mp4" type="video/mp4">
 						The Eightfold Path release trailer.
 					</video>
-					<div class="item-text"><span data-i18n="project.eightfold">Credited in: The Eightfold Path</span>
+					<div class="item-text"><span data-i18n="project.eightfold">The Eightfold Path</span>
 						<img loading="lazy" decoding="async" src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.eightfold.sub"></span></div>
+						<span class="item-sub" data-i18n="project.eightfold.sub">Credited as graphics programmer (PC and consoles)</span></div>
 				</div>
 			</a>
 			<a href="https://github.com/Sara01-s/SimpleMotions" target="_blank" rel="noopener noreferrer"
@@ -153,10 +185,10 @@
 						<source src="resources/video_simple_motions_demo_optimized_150speed.mp4" type="video/mp4">
 						Demo of the SimpleMotions custom animation software made by Sara.
 					</video>
-					<div class="item-text"><span data-i18n="project.animation">Custom Animation Software</span> <img loading="lazy" decoding="async"
+					<div class="item-text"><span data-i18n="project.animation">SimpleMotions</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.animation.sub"></span></div>
+						<span class="item-sub" data-i18n="project.animation.sub">Complete animation software, built in Unity/C#</span></div>
 				</div>
 			</a>
 			<a href="https://github.com/Sara01-s/Leadwort" target="_blank" rel="noopener noreferrer" class="project">
@@ -168,7 +200,7 @@
 					<div class="item-text"><span data-i18n="project.engine">Custom Game Engine</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.engine.sub"></span></div>
+						<span class="item-sub" data-i18n="project.engine.sub">C++ and OpenGL: scene view, render graph, material inspector</span></div>
 				</div>
 			</a>
 			<a href="https://github.com/Sara01-s/vecs" target="_blank" rel="noopener noreferrer" class="project">
@@ -182,7 +214,7 @@
 					<div class="item-text"><span data-i18n="project.ecs">C++ ECS API</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.ecs.sub"></span></div>
+						<span class="item-sub" data-i18n="project.ecs.sub">Entity Component System library, data-oriented design</span></div>
 				</div>
 			</a>
 			<a href="https://github.com/Sara01-s/v-engine-archive" target="_blank" rel="noopener noreferrer"
@@ -197,7 +229,7 @@
 					<div class="item-text"><span data-i18n="project.vulkan">C++ 3D Vulkan Renderer</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.vulkan.sub"></span></div>
+						<span class="item-sub" data-i18n="project.vulkan.sub">Renderer on top of my own ECS</span></div>
 				</div>
 			</a>
 			<a href="https://github.com/Sara01-s/C-Pong" target="_blank" rel="noopener noreferrer" class="project">
@@ -214,7 +246,7 @@
 					<div class="item-text"><span data-i18n="project.pong"><i>Pong</i> made in C and OpenGL</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.pong.sub"></span></div>
+						<span class="item-sub" data-i18n="project.pong.sub">No engine: game loop, input and rendering by hand</span></div>
 				</div>
 			</a>
 			<a href="https://leadwortstudios.github.io/Website/watercolor_intro.html" target="_blank"
@@ -225,7 +257,7 @@
 					<div class="item-text"><span data-i18n="project.watercolor">Watercolor Processor</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.watercolor.sub"></span></div>
+						<span class="item-sub" data-i18n="project.watercolor.sub">Watercolor-style image filter</span></div>
 				</div>
 			</a>
 			<a href="https://leadwortstudios.github.io/Website/kuwahara_intro.html" target="_blank"
@@ -235,7 +267,7 @@
 					<div class="item-text"><span data-i18n="project.kuwahara">Kuwahara Filter</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.kuwahara.sub"></span></div>
+						<span class="item-sub" data-i18n="project.kuwahara.sub">Painterly post-process filter</span></div>
 				</div>
 			</a>
 			<a href="https://github.com/Sara01-s/MinecraftShaders" target="_blank" rel="noopener noreferrer"
@@ -250,7 +282,7 @@
 					<div class="item-text"><span data-i18n="project.shaders">Minecraft Shaders with GLSL</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.shaders.sub"></span></div>
+						<span class="item-sub" data-i18n="project.shaders.sub">Real-time lighting and shadows</span></div>
 				</div>
 			</a>
 			<a href="blog/index.html" class="project">
@@ -267,7 +299,7 @@
 						Demonstrating fur rendering techniques in games.
 					</video>
 					<div class="item-text"><span data-i18n="project.blogfur">Blog: Rendering Fur in games</span>
-						<span class="item-sub" data-i18n="project.blogfur.sub"></span></div>
+						<span class="item-sub" data-i18n="project.blogfur.sub">Shell texturing, step by step</span></div>
 				</div>
 			</a>
 			<a href="https://assetstore.unity.com/publishers/3546" target="_blank" rel="noopener noreferrer"
@@ -280,7 +312,7 @@
 					<div class="item-text"><span data-i18n="project.assets">Co-Authored Assets</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="project.assets.sub"></span></div>
+						<span class="item-sub" data-i18n="project.assets.sub">Dithering shaders for a Unity Asset Store pack</span></div>
 				</div>
 			</a>
 		</section>
@@ -304,7 +336,7 @@
 					<div class="item-text"><span data-i18n="game.whatwouldyoudo">What would you do?</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon"> 
-						<span class="item-sub" data-i18n="game.whatwouldyoudo.sub"></span></div>
+						<span class="item-sub" data-i18n="game.whatwouldyoudo.sub">Short narrative choice game, Godot</span></div>
 				</div>
 			</a>
 			<a href="https://sara01.itch.io/just-one-more-song" target="_blank" rel="noopener noreferrer"
@@ -322,7 +354,7 @@
 					<div class="item-text"><span data-i18n="game.onemoresong">Just One More Song</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="game.onemoresong.sub"></span></div>
+						<span class="item-sub" data-i18n="game.onemoresong.sub">Short film-like game</span></div>
 				</div>
 			</a>
 			<a href="https://sara01.itch.io/sara-platformer-tdn" target="_blank" rel="noopener noreferrer"
@@ -340,7 +372,7 @@
 					<div class="item-text"><span data-i18n="game.platformer">Short platformer experience</span> <img loading="lazy" decoding="async"
 							src="resources/icon_open-in-new-tab.svg" class="external-link-icon"
 							alt="Open in new tab icon">
-						<span class="item-sub" data-i18n="game.platformer.sub"></span></div>
+						<span class="item-sub" data-i18n="game.platformer.sub">Short 2D platformer</span></div>
 				</div>
 			</a>
 		</section>
@@ -356,7 +388,7 @@
 						<img loading="lazy" decoding="async" src="resources/icon_youtube.svg" alt="YouTube icon" style="width: 20px; height: 20px;">
 					</div>
 					<video loop muted playsinline preload="metadata" data-autoplay
-						poster="resources/tex_engines.webp" data-i18n-attr="alt: talk.five" aria-label="">
+						poster="resources/tex_engines.webp" data-i18n-attr="aria-label: talk.five" aria-label="Game engines">
 						<source src="resources/video_talk_engines.mp4" type="video/mp4">
 					</video>
 					<div class="item-text"><span data-i18n="talk.five">Game engines</span> <img loading="lazy" decoding="async"
@@ -372,7 +404,7 @@
 						<img loading="lazy" decoding="async" src="resources/icon_youtube.svg" alt="YouTube icon" style="width: 20px; height: 20px;">
 					</div>
 					<video loop muted playsinline preload="metadata" data-autoplay
-						poster="resources/tex_audio.webp" data-i18n-attr="alt: talk.four" aria-label="">
+						poster="resources/tex_audio.webp" data-i18n-attr="aria-label: talk.four" aria-label="Audio synchronization">
 						<source src="resources/video_talk_audio.mp4" type="video/mp4">
 					</video>
 					<div class="item-text"><span data-i18n="talk.four">Audio synchronization</span> <img loading="lazy" decoding="async"
@@ -388,7 +420,7 @@
 						<img loading="lazy" decoding="async" src="resources/icon_youtube.svg" alt="YouTube icon" style="width: 20px; height: 20px;">
 					</div>
 					<video loop muted playsinline preload="metadata" data-autoplay
-						poster="resources/tex_habilidades_sociales.webp" data-i18n-attr="alt: talk.three" aria-label="">
+						poster="resources/tex_habilidades_sociales.webp" data-i18n-attr="aria-label: talk.three" aria-label="Social Skills">
 						<source src="resources/video_talk_social_skills.mp4" type="video/mp4">
 					</video>
 					<div class="item-text"><span data-i18n="talk.three">Social Skills</span> <img loading="lazy" decoding="async"
@@ -404,7 +436,7 @@
 						<img loading="lazy" decoding="async" src="resources/icon_youtube.svg" alt="YouTube icon" style="width: 20px; height: 20px;">
 					</div>
 					<video loop muted playsinline preload="metadata" data-autoplay
-						poster="resources/tex_dod.webp" data-i18n-attr="alt: talk.two" aria-label="">
+						poster="resources/tex_dod.webp" data-i18n-attr="aria-label: talk.two" aria-label="Data-Oriented Programming">
 						<source src="resources/video_talk_dod.mp4" type="video/mp4">
 					</video>
 					<div class="item-text"><span data-i18n="talk.two">Data-Oriented Programming</span> <img loading="lazy" decoding="async"
@@ -420,7 +452,7 @@
 						<img loading="lazy" decoding="async" src="resources/icon_youtube.svg" alt="YouTube icon" style="width: 20px; height: 20px;">
 					</div>
 					<video loop muted playsinline preload="metadata" data-autoplay
-						poster="resources/tex_shaders.webp" data-i18n-attr="alt: talk.one" aria-label="">
+						poster="resources/tex_shaders.webp" data-i18n-attr="aria-label: talk.one" aria-label="Introduction to Shaders">
 						<source src="resources/video_talk_shaders.mp4" type="video/mp4">
 					</video>
 					<div class="item-text"><span data-i18n="talk.one">Introduction to Shaders</span> <img loading="lazy" decoding="async"
@@ -433,8 +465,7 @@
 		<h2 class="category" id="contact" data-i18n="category.contact">CONTACT ME</h2>
 
 		<section class="contact">
-			<p class="contact-intro" data-i18n="contact.intro">Hiring for gameplay or tools programming, or have a
-				project in mind? Write me.</p>
+			<p class="contact-intro" data-i18n="contact.intro">Hiring for gameplay or tools programming, or have a project in mind? Write me.</p>
 
 			<form class="contact-form" novalidate>
 				<div class="field">
@@ -470,8 +501,7 @@
 
 				<div class="form-actions">
 					<button type="submit" class="submit-button" data-i18n="contact.send">Send message</button>
-					<a class="contact-direct" href="#" data-contact-mailto data-i18n="contact.direct">Or email me
-						directly</a>
+					<a class="contact-direct" href="#" data-contact-mailto data-i18n="contact.direct">Or email me directly</a>
 				</div>
 
 				<p class="form-status" role="status" aria-live="polite"></p>
